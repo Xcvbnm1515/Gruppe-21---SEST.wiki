@@ -11,3 +11,6 @@ Christine Loren Hansen:
 SDU mail: chha319@student.sdu.dk
 Privat mail: chri69t7@icloud.com
 
+Karthikan Vimalarasan
+SDU mail: kavim19@student.sdu.dk
+privat mail: karthi2012@live.dk
