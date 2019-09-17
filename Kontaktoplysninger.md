@@ -14,3 +14,7 @@ Privat mail: chri69t7@icloud.com
 Karthikan Vimalarasan
 SDU mail: kavim19@student.sdu.dk
 privat mail: karthi2012@live.dk
+
+Cüheyman Kaya
+SDU mail : cukay19@student.sdu.dk
+privat mail: cuheymankaya@live.dk
