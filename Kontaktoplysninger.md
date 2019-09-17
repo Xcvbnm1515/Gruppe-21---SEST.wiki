@@ -7,4 +7,7 @@ Emil Astrup Thomsen:
 SDU mail: Ethom19@student.sdu.dk
 Privat mail: Emilo1234@me.com
 
+Christine Loren Hansen:
+SDU mail: chha319@student.sdu.dk
+Privat mail: chri69t7@icloud.com
 
