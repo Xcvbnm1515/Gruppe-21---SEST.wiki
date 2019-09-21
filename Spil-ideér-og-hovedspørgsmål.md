@@ -10,7 +10,7 @@
 2. Spil Idé 2 og hovedspørgsmål
 * 
 
-## Karthikhan
+## Karthikan
 1. Spil Idé 1 og hovedspørgsmål
 * 
 2. Spil Idé 2 og hovedspørgsmål
