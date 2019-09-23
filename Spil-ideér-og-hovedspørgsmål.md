@@ -12,10 +12,14 @@
 
 ## Karthikan
 1. Spil Idé 1 og hovedspørgsmål
+** valgt 14 livet i havet:
+**Mange af hverdagens produkter indeholder mikroplast, uden man som forbruger ved, at det ender i havet. Dette er et stort problem for både mennesker og dyr. Dette spil skal movere modtager til at tænke over hvordan man behandler mikroplast.
+**Mit spil ide er at man lave et hav med fisk og mikroplast, hvor det så gælder om at samle mikroplasten inden fiskene spiser det, hvor der er flere stadier hvor det bliver svære at nå at samle mikroplasten, så kunne rummene være havets zoner, for eksempel mesoplagisk zone.
 * 
 2. Spil Idé 2 og hovedspørgsmål
-* 
-
+* * valgt 2 sult 
+** Mange i denne verden dør af sult, det er derfor et af verdens største problemer, men mange individer ved ikke hvor stort et omfang det er, defor er det vigtigt med dette spil at få modtager til at indse hvor stort et problem det er.
+** Mit spil ide er at man starter i en landsby hvor man skal finde råvare til samfundet, men der er tid på med flere stadier. Når man finder et stykke mad, skal man tilbage til hovedebygning og ligge det, men hvis man ikke når at finde nok madvare dør noget af befolkningen......
 ## Emil
 1. Spil Idé 1 og hovedspørgsmål
 * 
