@@ -28,9 +28,15 @@
 
 ## Alexander
 1. Spil Idé 1 og hovedspørgsmål
-* 
+* Spil idé et 13 KLIMA INDSATS 
+Man arbejde på en genbrugsstation, her er der mange af brugerne som, efterlader affald liggende på jorden og i forskellige containere. DET er din opgave som medarbejder, at torterer de forskellige containere. Det skal du nå inden din vagt er færdige. 
+Timer på spillet. Du får mere i score jo flere rigtige flytninger du har lavet. Hvert objekt giver mindre score, hvis du har fejl placeret det engang eller mere. 
+Hver gang man ligger noget affald på plads, så kommer der ”sjove facts op” 
+
 2. Spil Idé 2 og hovedspørgsmål
-* 
+* Spil 2 4 KVALITETS UDDANNELSE og 10 MINDRE ULIGHED 
+Du er en lille afrikansk dreng, du skal på din første skoledag, men det er noget af en udfordring. For det er en lang vej, den kan være farlig, det kommer an på den rute du tager. Du skal prøve, at komme til skole, med så meget energi, som muligt for, at være klar til indlæring. 
+
 
 ## Tobias
 1. Spil Idé 1 og hovedspørgsmål
