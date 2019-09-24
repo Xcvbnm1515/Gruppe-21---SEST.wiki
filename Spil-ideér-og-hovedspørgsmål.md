@@ -11,10 +11,11 @@ Fedme eksempelvis kan tages som udgangspunkt, og at ikke er kun det enkelte indi
 ## Christine
 1. Spil Idé 1 og hovedspørgsmål
 * **Verdensmål**: 1) Fattigdom og 11) Bæredygtige byer og lokalsamfund og bosættelser
+* En teenager bor i et slumkvarteret og bor sammen med hans/hendes lille søster/bror, hvor han/hun skal passe på ham/hende. 
 
 2. Spil Idé 2 og hovedspørgsmål
 * **Verdensmål**: 1) Fattigdom og 4) Kvalitetsuddannelse
-
+* Min mors eget oplevelse, da hun voksede op. Hun boede sammen med hendes 9 søskende, far og mor på et lille hus i storbyen. 
 
 ## Karthikan
 1. Spil Idé 1 og hovedspørgsmål
