@@ -29,9 +29,13 @@ Fedme eksempelvis kan tages som udgangspunkt, og at ikke er kun det enkelte indi
 ** Mit spil ide er at man starter i en landsby hvor man skal finde råvare til samfundet, men der er tid på med flere stadier. Når man finder et stykke mad, skal man tilbage til hovedebygning og ligge det, men hvis man ikke når at finde nok madvare dør noget af befolkningen......
 ## Emil
 1. Spil Idé 1 og hovedspørgsmål
-* 
+* Hvordan kan et individ være med til at gøre en forskel når det kommer til fattigdom?
+Første scene kan være en person der stiller spørgsmålstegn ved selve hovedspørgsmålet , hvorefter der bliver skiftet scene til en person der går på sin PC og donerer penge til en god årsag og så kan man få valget om at melde sig til en fundraiser for fattige
+
 2. Spil Idé 2 og hovedspørgsmål
-* 
+* Hvordan kan et individ være med til at gøre en forskel når det kommer til stoppe sult?
+Første scene kan være en person der stiller spørgsmålstegn ved selve hovedspørgsmålet, hvorefter næste scene kommer frem hvor man får valget om at donere penge til folk uden mad. Næste scene får man valget om at melde sig til et suppekøkken der deler mad ud til dem der ikke har.
+
 
 ## Alexander
 1. Spil Idé 1 og hovedspørgsmål
