@@ -8,7 +8,7 @@
 1. Spil Idé 1 og hovedspørgsmål
 *  Fattigdom og Bæredygtige byer og lokalsamfund og bosættelser
 2. Spil Idé 2 og hovedspørgsmål
-* 
+* Fattigdom og Kvalitetsuddannelse
 
 ## Karthikan
 1. Spil Idé 1 og hovedspørgsmål
