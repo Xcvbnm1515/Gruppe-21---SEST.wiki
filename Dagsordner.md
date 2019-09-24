@@ -4,7 +4,7 @@
 ### Dagsorden for 24-09-19
 **Vejledermøde:** [24-09-19](https://docs.google.com/document/d/1AFdy83OJY4bHdSDNDevdcF_WEoGS6Lr9hCFCS3LSVu4/edit)
 
-### Dagsorden for 07-09-19
+### Dagsorden for 27-09-19
 **Gruppemøde:**
 
 ### Dagsorden for 01-10-19
