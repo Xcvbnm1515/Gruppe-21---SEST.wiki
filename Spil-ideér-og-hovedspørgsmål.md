@@ -14,7 +14,7 @@
 1. Spil Idé 1 og hovedspørgsmål
 ** valgt 14 livet i havet:
 **Mange af hverdagens produkter indeholder mikroplast, uden man som forbruger ved, at det ender i havet. Dette er et stort problem for både mennesker og dyr. Dette spil skal movere modtager til at tænke over hvordan man behandler mikroplast.
-**Mit spil ide er at man lave et hav med fisk og mikroplast, hvor det så gælder om at samle mikroplasten inden fiskene spiser det, hvor der er flere stadier hvor det bliver svære at nå at samle mikroplasten, så kunne rummene være havets zoner, for eksempel mesoplagisk zone.
+*Mit spil ide er at man lave et hav med fisk og mikroplast, hvor det så gælder om at samle mikroplasten inden fiskene spiser det, hvor der er flere stadier hvor det bliver svære at nå at samle mikroplasten, så kunne rummene være havets zoner, for eksempel mesoplagisk zone.
 * 
 2. Spil Idé 2 og hovedspørgsmål
 * * valgt 2 sult 
