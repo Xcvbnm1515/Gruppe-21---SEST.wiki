@@ -11,7 +11,6 @@ Fedme eksempelvis kan tages som udgangspunkt, og at ikke er kun det enkelte indi
 ## Christine
 1. Spil Idé 1 og hovedspørgsmål
 * **Verdensmål**: 1) Fattigdom og 11) Bæredygtige byer og lokalsamfund og bosættelser
-``Der er mange mennesker der bor i fattigdom
 
 2. Spil Idé 2 og hovedspørgsmål
 * **Verdensmål**: 1) Fattigdom og 4) Kvalitetsuddannelse
