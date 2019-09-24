@@ -1,8 +1,12 @@
 ## Cuheyman
 1. Spil Idé 1 og hovedspørgsmål
-* 
+* Hvordan kan fattigdom forebygges? 
+Vi kan vise forskellige scenarier, som er resultatet af for meget ulighed og komme med løsninger.  F.eks. at hungersnød, ingen optimal ressource for overlevelse m.m.
 2. Spil Idé 2 og hovedspørgsmål
-* 
+* Hvorfor er det vigtigt at vi kender til sundhed og trivsel?
+Spillet kan vise forskellige scenarier hvori, vigtigheden af sundhed kunne have reddet vedkommende fra den pågældende situation.
+Fedme eksempelvis kan tages som udgangspunkt, og at ikke er kun det enkelte individ der rammes men også dem omkring en familien osv. 
+
 
 ## Christine
 1. Spil Idé 1 og hovedspørgsmål
