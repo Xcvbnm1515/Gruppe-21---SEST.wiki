@@ -1,1 +1,1 @@
-### Velkommen :) 🥇 
+### Velkommen til gruppe 21 wiki side! 
