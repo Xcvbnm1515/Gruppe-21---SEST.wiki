@@ -3,7 +3,7 @@ Velkommen til Dagsorden-side. Herunder ses dagsordenerne til den pågældende da
 ### Vejledermøde: [17-09-19](https://docs.google.com/document/d/1dgQF42czauehsR0_4EdJX-6P8b0XFa1xDjMc4xFRcVM/edit)
 ### Vejledermøde: [24-09-19](https://docs.google.com/document/d/1AFdy83OJY4bHdSDNDevdcF_WEoGS6Lr9hCFCS3LSVu4/edit)
 ### Gruppemøde: [27-09-19](https://docs.google.com/document/d/1uF8RBCn9YgXy_EtDGgvN1dQCeWlhibbmU_c849xLns8/edit)
-### Vejledermøde: 01-10-19
+### Vejledermøde: [01-10-19] (https://docs.google.com/document/d/1u9N1RUBeJ5F1uIjiQXw8gJrr07v4xx98nEgGWoaB7KU/edit)
 ### Vejledermøde: 08-10-19
 ### Vejledermøde: 22-10-19
 ### Vejledermøde: 29-10-19
