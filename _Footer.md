@@ -1,1 +1,0 @@
-### Velkommen til gruppe 21's wiki side!🏅
