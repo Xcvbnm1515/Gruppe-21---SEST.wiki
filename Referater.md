@@ -10,6 +10,3 @@
 ### Vejledermøde:
 
 
-
-### Referat for 
-**Vejledermøde:**
