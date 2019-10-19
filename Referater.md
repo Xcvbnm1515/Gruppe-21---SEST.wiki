@@ -1,3 +1,5 @@
+Velkommen til referater til vejledermøder for gruppe 21. Der laves kun referater til vejledermøder. Mvh Gruppe 21
+
 ### Vejledermøde: [10-09-19](https://docs.google.com/document/d/1XRqlNzo239NDpg02eipgkJtFqn3lbdUu4iFZl_XVAn0/edit)
 
 ### Vejledermøde: [17-09-19](https://docs.google.com/document/d/1JyQAER5Ve9cHDnyyxi4pnueEQ9jJeWtzMt1pUs6lVaQ/edit)
