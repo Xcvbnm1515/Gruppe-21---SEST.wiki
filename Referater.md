@@ -4,7 +4,7 @@ Velkommen til referater til vejledermøder for gruppe 21. Der laves kun referate
 
 ### Vejledermøde: [17-09-19](https://docs.google.com/document/d/1JyQAER5Ve9cHDnyyxi4pnueEQ9jJeWtzMt1pUs6lVaQ/edit)
 
-### Vejledermøde:[24-09-19](https://docs.google.com/document/d/1osou5wLC-ltIJRvrkPTRpDWU-xltnciLAxiaiDo70rU/edit)
+### Vejledermøde: [24-09-19](https://docs.google.com/document/d/1osou5wLC-ltIJRvrkPTRpDWU-xltnciLAxiaiDo70rU/edit)
 
 ### Vejledermøde: [01-10-19](https://docs.google.com/document/d/1Te2viRovCkn6EMmMNgHEOE8po3GhNmXtz9gE7JAq3xQ/edit)
 
