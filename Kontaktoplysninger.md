@@ -18,3 +18,7 @@ privat mail: karthi2012@live.dk
 Cüheyman Kaya
 SDU mail : cukay19@student.sdu.dk
 privat mail: cuheymankaya@live.dk
+
+Wahid Tobias Winberg
+SDU mail : waraz19@student.sdu.dk
+Privat mail : wahidtobiaswr@gmail.com
