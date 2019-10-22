@@ -12,3 +12,4 @@ Metal: 5
 I alt: 119
 
 # https://www.reusethisbag.com/articles/kids-guide-to-recycling/
+1. People used to recycle metal products such as rings, knives, and other metal items to make other things
