@@ -10,3 +10,5 @@ Glas: 27
 Plast: 9
 Metal: 5
 I alt: 119
+
+# https://www.reusethisbag.com/articles/kids-guide-to-recycling/
