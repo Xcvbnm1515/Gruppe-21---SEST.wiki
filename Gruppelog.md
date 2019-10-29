@@ -1,17 +1,16 @@
-### Gruppelog for [17-09-19](https://docs.google.com/document/d/1dgQF42czauehsR0_4EdJX-6P8b0XFa1xDjMc4xFRcVM/edit)
-### Gruppelog for [24-09-19](https://docs.google.com/document/d/1AFdy83OJY4bHdSDNDevdcF_WEoGS6Lr9hCFCS3LSVu4/edit)
-### Gruppelog for [27-09-19](https://docs.google.com/document/d/14xtOh4zKQXp8sJN0m9u3p6WweyTiU2zidUo7-0MZo2k/edit)
-
-### Gruppelog for  
-
-
-### Gruppelog for 
-
-
-### Gruppelog for  
-
-
-### Gruppelog for 
-
-
-### Gruppelog 
+### Gruppelog: [17-09-19](https://docs.google.com/document/d/1dgQF42czauehsR0_4EdJX-6P8b0XFa1xDjMc4xFRcVM/edit)
+### Gruppelog: [24-09-19](https://docs.google.com/document/d/1AFdy83OJY4bHdSDNDevdcF_WEoGS6Lr9hCFCS3LSVu4/edit)
+### Gruppelog: [27-09-19](https://docs.google.com/document/d/14xtOh4zKQXp8sJN0m9u3p6WweyTiU2zidUo7-0MZo2k/edit)
+### Gruppelog: [01-10-19](https://docs.google.com/document/d/1QB7a2fJidoiFBQee3bgTvKMAVcQuI_QEiGUXuCEQncw/edit)
+### Gruppelog: [04-10-19](https://docs.google.com/document/d/1H7Ig1CTusFFbO8Ay2w536SNR5UymPX7zT8W0NPcxyE0/edit)
+### Gruppelog: [08-10-19](https://docs.google.com/document/d/1D1ZvOSLw-sFsMqnd_zjzWuRSg7XQfnUDrfcQadsPgv8/edit)
+### Gruppelog: [15-10-19](https://docs.google.com/document/d/1mE2v6S29ZR3NYb6eRbXA_bcDA9T2ZJrG9K93c_qqmI8/edit)
+### Gruppelog: [22-10-19](https://docs.google.com/document/d/12xqevpC9u8LHGdEkrx75MGI3M60kxtEeEDFuUU7w29g/edit)
+### Gruppelog: [24-10-19](https://docs.google.com/document/d/13kLbeGAGxg4SuiOdNKTyyhx0ke4Hd0GpGf-AtQq14fA/edit)
+### Gruppelog: []()
+### Gruppelog: []()
+### Gruppelog: []()
+### Gruppelog: []()
+### Gruppelog: []()
+### Gruppelog: []()
+### Gruppelog: []() 
