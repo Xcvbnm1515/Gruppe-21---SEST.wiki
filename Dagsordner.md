@@ -9,6 +9,10 @@ Velkommen til Dagsorden-siden for gruppe 21. Der laves kun dagsordner for vejled
 ### Vejledermøde: [22-10-19](https://docs.google.com/document/d/1oA53H6tDxl2Qw7pGxSQHQoHMzxMahEvmKrf8Ineu5ec/edit)
 ### Gruppemøde: [24-10-19](https://docs.google.com/document/d/1LRZO6NvENigWwjUGDKg3yRleRmrHl99hGkolmwa6fwM/edit)
 ### Vejledermøde: [29-10-19](https://docs.google.com/document/d/1yM843-63eB8MkIBwObsxth-Yihi9fc9pMak-Oz-gwxc/edit)
-Denne er først blevet lagt op den 28-10-19
 ### Vejledermøde: [05-11-19](https://docs.google.com/document/d/1FimHbCKUF_Sm8kmpsSsL-uAEhg4eSTu0ifnfQMeZC8Y/edit)
-
+### Gruppemøde: [12-11-19](https://docs.google.com/document/d/1vwHhZQTsniy0kA2wtGhKn390TYYhRhiksNpZQPq3DXg/edit)
+### Vejledermøde: [19-11-19](https://docs.google.com/document/d/117WdJhxBJHgy8B5aMhB9qkIS58YHYvIePimK05SSu4g/edit)
+### Gruppemøde: [21-11-19](https://docs.google.com/document/d/19YhQug-3FloYjORaApci1YEKYqojU1qLdrGe08HEIpA/edit)
+### Vejledermøde: [26-11-19](https://docs.google.com/document/d/1AGFMzl01TNu_-CAHaphHR1lo89jrBivyJ80-5fjjtU0/edit)
+### Gruppemøde: [28-11-19](https://docs.google.com/document/d/1Rq7-vfWtArd8EmiZ6UoZN11JazBHWDwXTP3pxRfJB-s/edit)
+### Vejledermøde: [02-12-19](https://docs.google.com/document/d/1YNwbE4VuEoFB49MMHfcjjbFEDfj9lad2ooGzlJ7JZ1A/edit)
