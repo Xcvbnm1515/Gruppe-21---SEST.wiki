@@ -16,3 +16,8 @@ Velkommen til Dagsorden-siden for gruppe 21. Der laves kun dagsordner for vejled
 ### Vejledermøde: [26-11-19](https://docs.google.com/document/d/1AGFMzl01TNu_-CAHaphHR1lo89jrBivyJ80-5fjjtU0/edit)
 ### Gruppemøde: [28-11-19](https://docs.google.com/document/d/1Rq7-vfWtArd8EmiZ6UoZN11JazBHWDwXTP3pxRfJB-s/edit)
 ### Vejledermøde: [03-12-19](https://docs.google.com/document/d/1YNwbE4VuEoFB49MMHfcjjbFEDfj9lad2ooGzlJ7JZ1A/edit)
+### Vejledermøde: [10-12-19](https://docs.google.com/document/d/1ipMr6s573_hMuu6NzDVl7_0FbnXQoAVWSlnsyf6eXrA/edit)
+### Gruppemøde: [12-12-19](https://docs.google.com/document/d/1ipMr6s573_hMuu6NzDVl7_0FbnXQoAVWSlnsyf6eXrA/edit)
+
+
+
