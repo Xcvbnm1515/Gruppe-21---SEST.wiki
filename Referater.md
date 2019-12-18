@@ -10,5 +10,5 @@ Velkommen til referater til vejledermøder for gruppe 21. Der laves kun referate
 ### Vejledermøde: [26-11-19](https://docs.google.com/document/d/19qOOl526P9RedfoFiotZCcXZZGEDqd6A-C5KL6pXcx4/edit)
 ### Vejledermøde: [03-12-19](https://docs.google.com/document/d/1LcIoggL944n3v0A7f7J6EP1ymNViRwqERsq3egIsPlw/edit)
 ### Vejledermøde: [10-12-19](https://docs.google.com/document/d/1bmppD_W8U2EKsKMh8eceuvFF5KXqlAQuzhn1eWPpv0k/edit)
-
+### Vejledermøde: [18-12-19](https://docs.google.com/document/d/1ZwLJ8bssvMS9ZAFmLBuCP0XLyZTrOWOFaDqwHtmhpJE/edit)
 
