@@ -17,3 +17,4 @@
 ### Gruppelog: [21-11-19](https://docs.google.com/document/d/1-svtZswkjab2VQ-bgczJu3SPka72MWnUxVFubZmScTU/edit) 
 ### Gruppelog: [26-11-19](https://docs.google.com/document/d/1ngxAGliq3Bacpvw5fXwgr4PQ_H-pHsoOX4UA_hAUTTI/edit) 
 ### Gruppelog: [03-12-19](https://docs.google.com/document/d/10g9V2oNLpmnc1d7HesFcRL7S1O3e5NAPFhLkyLhkqZc/edit) 
+### Gruppelog: [17-12-19](https://docs.google.com/document/d/1g76-lBPRPgc4lFUr81UgiJT8rDM07mv5JkmvpFenCXM/edit)
