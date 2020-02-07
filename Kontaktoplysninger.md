@@ -20,5 +20,5 @@ SDU mail : cukay19@student.sdu.dk
 privat mail: cuheymankaya@live.dk
 
 Wahid Tobias Winberg Razzaghi
-SDU mail : waraz19@student.sdu.dk
-Privat mail : wahidtobiaswr@gmail.com
+SDU mail : 
+Privat mail : 
