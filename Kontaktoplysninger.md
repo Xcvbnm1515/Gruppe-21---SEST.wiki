@@ -19,6 +19,6 @@ Cüheyman Kaya
 SDU mail : cukay19@student.sdu.dk
 privat mail: cuheymankaya@live.dk
 
-Wahid Tobias Winberg Razzaghi
+WT
 SDU mail : 
 Privat mail : 
